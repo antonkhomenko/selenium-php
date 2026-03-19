@@ -1,0 +1,18 @@
+{
+    "name": "anton/bas_test_task",
+    "autoload": {
+        "psr-4": {
+            "Anton\\BasTestTask\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "antonkhomenko",
+            "email": "antonkhomenko5@gmail.com"
+        }
+    ],
+    "require": {
+        "php-webdriver/webdriver": "^1.16",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
